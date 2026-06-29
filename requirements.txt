@@ -1,0 +1,11 @@
+torch
+transformers
+datasets<4.0.0
+evaluate
+seqeval
+accelerate
+pandas
+matplotlib
+scikit-learn
+streamlit
+torchvision

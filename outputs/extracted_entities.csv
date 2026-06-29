@@ -1,0 +1,15 @@
+text,entity,entity_type,score
+John has diabetes and takes metformin daily.,john,PATIENT_INFO,0.9874
+John has diabetes and takes metformin daily.,diabetes,DISEASE,0.9744
+John has diabetes and takes metformin daily.,metformin,MEDICATION,0.9773
+Mary reported chest pain and shortness of breath.,mary,PATIENT_INFO,0.9905
+Mary reported chest pain and shortness of breath.,chest pain,SYMPTOM,0.9916
+Mary reported chest pain and shortness of breath.,shortness of breath,SYMPTOM,0.9904
+Radiation therapy was planned for lung cancer.,radiation therapy,TREATMENT,0.9906
+Radiation therapy was planned for lung cancer.,lung cancer,DISEASE,0.9912
+The 65-year-old male was prescribed lisinopril for hypertension.,65 - year - old male,PATIENT_INFO,0.9948
+The 65-year-old male was prescribed lisinopril for hypertension.,lisinopril,MEDICATION,0.9747
+The 65-year-old male was prescribed lisinopril for hypertension.,hypertension,DISEASE,0.9525
+Physical therapy helped the patient with back pain.,physical therapy,TREATMENT,0.9897
+Physical therapy helped the patient with back pain.,patient,PATIENT_INFO,0.9848
+Physical therapy helped the patient with back pain.,back pain,SYMPTOM,0.9923

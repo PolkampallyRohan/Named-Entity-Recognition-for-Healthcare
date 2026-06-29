@@ -1,0 +1,135 @@
+
+<html>
+<head>
+    <title>Healthcare NER Entity Visualization</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+        th, td {
+            border: 1px solid #cccccc;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+    <h1>Healthcare NER Entity Visualization</h1>
+    <p>This table shows entities extracted by the fine-tuned biomedical Transformer model.</p>
+    <table>
+        <tr>
+            <th>Source Text</th>
+            <th>Extracted Entity</th>
+            <th>Entity Type</th>
+            <th>Confidence Score</th>
+        </tr>
+        
+    <tr>
+        <td>John has diabetes and takes metformin daily.</td>
+        <td>john</td>
+        <td>PATIENT_INFO</td>
+        <td>0.9874</td>
+    </tr>
+    
+    <tr>
+        <td>John has diabetes and takes metformin daily.</td>
+        <td>diabetes</td>
+        <td>DISEASE</td>
+        <td>0.9744</td>
+    </tr>
+    
+    <tr>
+        <td>John has diabetes and takes metformin daily.</td>
+        <td>metformin</td>
+        <td>MEDICATION</td>
+        <td>0.9773</td>
+    </tr>
+    
+    <tr>
+        <td>Mary reported chest pain and shortness of breath.</td>
+        <td>mary</td>
+        <td>PATIENT_INFO</td>
+        <td>0.9905</td>
+    </tr>
+    
+    <tr>
+        <td>Mary reported chest pain and shortness of breath.</td>
+        <td>chest pain</td>
+        <td>SYMPTOM</td>
+        <td>0.9916</td>
+    </tr>
+    
+    <tr>
+        <td>Mary reported chest pain and shortness of breath.</td>
+        <td>shortness of breath</td>
+        <td>SYMPTOM</td>
+        <td>0.9904</td>
+    </tr>
+    
+    <tr>
+        <td>Radiation therapy was planned for lung cancer.</td>
+        <td>radiation therapy</td>
+        <td>TREATMENT</td>
+        <td>0.9906</td>
+    </tr>
+    
+    <tr>
+        <td>Radiation therapy was planned for lung cancer.</td>
+        <td>lung cancer</td>
+        <td>DISEASE</td>
+        <td>0.9912</td>
+    </tr>
+    
+    <tr>
+        <td>The 65-year-old male was prescribed lisinopril for hypertension.</td>
+        <td>65 - year - old male</td>
+        <td>PATIENT_INFO</td>
+        <td>0.9948</td>
+    </tr>
+    
+    <tr>
+        <td>The 65-year-old male was prescribed lisinopril for hypertension.</td>
+        <td>lisinopril</td>
+        <td>MEDICATION</td>
+        <td>0.9747</td>
+    </tr>
+    
+    <tr>
+        <td>The 65-year-old male was prescribed lisinopril for hypertension.</td>
+        <td>hypertension</td>
+        <td>DISEASE</td>
+        <td>0.9525</td>
+    </tr>
+    
+    <tr>
+        <td>Physical therapy helped the patient with back pain.</td>
+        <td>physical therapy</td>
+        <td>TREATMENT</td>
+        <td>0.9897</td>
+    </tr>
+    
+    <tr>
+        <td>Physical therapy helped the patient with back pain.</td>
+        <td>patient</td>
+        <td>PATIENT_INFO</td>
+        <td>0.9848</td>
+    </tr>
+    
+    <tr>
+        <td>Physical therapy helped the patient with back pain.</td>
+        <td>back pain</td>
+        <td>SYMPTOM</td>
+        <td>0.9923</td>
+    </tr>
+    
+    </table>
+</body>
+</html>
